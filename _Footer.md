@@ -1,4 +1,4 @@
-## Disclaimer
+### Disclaimer
 
 This document was prepared as an account of work sponsored by an agency of the United States
 government. Neither the United States government nor Lawrence Livermore National Security, LLC,
