@@ -1,5 +1,3 @@
-### Disclaimer
-
 This document was prepared as an account of work sponsored by an agency of the United States
 government. Neither the United States government nor Lawrence Livermore National Security, LLC,
 nor any of their employees makes any warranty, expressed or implied, or assumes any legal liability or
