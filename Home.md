@@ -14,7 +14,7 @@ There is currently limited but growing support for C++ features, and a custom ve
 2. [Supported C++ Features](Supported-C++-Features) - Outlines the currently supported subset of C++ 
 3. [The Verification Language](The-Verification-Language) - Outlines the grammar and basic usage of the verification language
 4. [Verification Language Builtins](Verification-Language-Builtins) - Outlines certain builtin functions and literals to the verification language to assist in expressing verification conditions
-5. [What is Verified?](What-is-Verified?) - Explains what all Castor checks in addition to proving VCs
+5. [What is Verified?](What-is-Verified%3F) - Explains what all Castor checks in addition to proving VCs
 
 ## Release
 
