@@ -75,7 +75,7 @@ Listed below is a non-comprehensive and possibly out-of-date list of supported C
 | **Templates**               | Partial ⚠️ | Partial ⚠️ | Partial ⚠️ | Template metaprogramming is not fully supported |
 | **Preprocessing**           | Full ✅    | Full ✅    | Full ✅    ||
 
-## Supported C++ headers
+## Supported C++ Headers
 
 Below is a list of headers that have been verified and annotated to work with Castor.
 
