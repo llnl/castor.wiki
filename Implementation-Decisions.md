@@ -6,17 +6,17 @@ For fundamental integer types, Castor implements the [LP64 data model](https://e
 | `char`                   |     8     |    1     | -128 to 127 |
 | `short int`              |     16    |    2     | -32768 to 32767 |
 | `int`                    |     32    |    4     | -2147483648 to 2147483647 |
-| `long int`               |     64    |    4     | -9223372036854775808 to 9223372036854775807 |
+| `long int`               |     64    |    8     | -9223372036854775808 to 9223372036854775807 |
 | `long long int`          |     64    |    8     | -9223372036854775808 to 9223372036854775807 |
 | `signed char`            |     8     |    1     | -128 to 127 |
 | `signed short int`       |     16    |    2     | -32768 to 32767 |
 | `signed int`             |     32    |    4     | -2147483648 to 2147483647 |
-| `signed long int`        |     64    |    4     | -9223372036854775808 to 9223372036854775807 |
+| `signed long int`        |     64    |    8     | -9223372036854775808 to 9223372036854775807 |
 | `signed long long int`   |     64    |    8     | -9223372036854775808 to 9223372036854775807 |
 | `unsigned char`          |     8     |    1     | 0 to 255    |
 | `unsigned short int`     |     16    |    2     | 0 to 65535  |
 | `unsigned int`           |     32    |    4     | 0 to 4294967295 |
-| `unsigned long int`      |     64    |    4     | 0 to 18446744073709551615 |
+| `unsigned long int`      |     64    |    8     | 0 to 18446744073709551615 |
 | `unsigned long long int` |     64    |    8     | 0 to 18446744073709551615 |
 | `wchar_t`                |     8     |    1     | 0 to 255    |
 | `char16_t`               |     16    |    2     | 0 to 65535  |
